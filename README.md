@@ -70,3 +70,6 @@ Serverful means you manage persistent servers (physical, virtual, or containeriz
 **Cons:**
 - ❌ You manage scaling, patching, monitoring
 - ❌ Pay even when idle
+
+### horizontal scaling vs vertical scaling
+
